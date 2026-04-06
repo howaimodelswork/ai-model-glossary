@@ -29,3 +29,7 @@ A plain-English glossary for people who want to understand how modern AI models 
 ## Website
 
 [https://www.howaimodelswork.com/](https://www.howaimodelswork.com/)
+
+## About
+
+This repository supports the educational work published at [HowAIModelsWork.com](https://www.howaimodelswork.com/).
